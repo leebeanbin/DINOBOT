@@ -17,8 +17,8 @@ dinobot은 동일 개발자가 구성한 3개 프로젝트 포트폴리오의 �
 
 | 프로젝트 | 역할 | 스택 |
 |---------|------|------|
-| **[beanllm](https://github.com/leebeanbin/beanllm)** | AI 인프라 — 8개 LLM 프로바이더 통합 라이브러리 (PyPI) | Python · 6,340 tests |
-| **[careerOS](https://github.com/leebeanbin/careerOS)** | 커리어 AI 플랫폼 백엔드 | Spring Boot 3.3 · 415 tests |
+| **[beanllm](https://github.com/leebeanbin/beanllm)** | AI 인프라 — 8개 LLM 프로바이더 통합 라이브러리 (PyPI) | Python · [CI 6,454개 통과](https://github.com/leebeanbin/beanllm/actions/runs/51633314760/job/159597736436) |
+| **[careerOS](https://github.com/leebeanbin/careerOS)** | 커리어 AI 플랫폼 백엔드 | Spring Boot 3.3 · `@Test` 543개 · [CI 536개 통과](https://github.com/leebeanbin/careerOS/actions/runs/51710601007) |
 | **dinobot** ← (this repo) | Discord 커리어 봇 + Notion 협업 봇 | Python · FastAPI · Discord.py |
 
 **연결 방식:**
